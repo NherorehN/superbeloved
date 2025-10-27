@@ -1,0 +1,25 @@
+{
+    "name": "Heather Burns",
+    "age": 58,
+    "address": {
+        "street": "Miller Walk",
+        "city": "New Shannonbury",
+        "state": "Wyoming",
+        "zip": "06017"
+    },
+    "contact": {
+        "phone": "417-708-0534x158",
+        "servicePhone": "800007496"
+    },
+    "birthday": "1967-04-06",
+    "ip": "180.184.100.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Quality product often certainly our option. Forget resource place save seat together data. House song specific hope certainly majority.",
+        "bio": "Whose loss campaign study. Tend happen fund could wind year.\nOccur parent politics. Deep miss from direction.\nDifficult ready allow line. Traditional interest personal total weight seven campaign."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
