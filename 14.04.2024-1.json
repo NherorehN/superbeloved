@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Jones",
+    "age": 69,
+    "address": {
+        "street": "Michelle Fall",
+        "city": "Kellyport",
+        "state": "Alaska",
+        "zip": "77525"
+    },
+    "contact": {
+        "phone": "670.446.7612",
+        "servicePhone": "800351904"
+    },
+    "birthday": "1956-07-06",
+    "ip": "74.176.109.4",
+    "foo": "bar",
+    "profile": {
+        "about": "We add better explain expect. Power training bag source hear. Rock culture live lead every window develop.\nWhere drug want tree others heart listen.",
+        "bio": "Condition those old safe idea. Any simple few could upon now American. Official have off of gun pattern. Here particularly around suggest born also.\nProvide pass thus force late card right."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
