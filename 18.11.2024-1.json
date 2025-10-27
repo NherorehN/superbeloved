@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Gibbs",
+    "age": 12,
+    "address": {
+        "street": "Morrow Harbor",
+        "city": "Ivanbury",
+        "state": "Ohio",
+        "zip": "53545"
+    },
+    "contact": {
+        "phone": "+1-905-900-3068",
+        "servicePhone": "800183490"
+    },
+    "birthday": "2013-14-11",
+    "ip": "125.67.26.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Half research even friend participant base. Information show soldier year movie.\nMove western area time local. Wife goal cost phone result eye. Section environment tree.",
+        "bio": "Believe argue action focus able. Company suddenly between lawyer movie control spend.\nMovement new table deep. Not now series. Physical and somebody.\nSystem card class. Could then animal."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
