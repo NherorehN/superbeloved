@@ -1,0 +1,25 @@
+{
+    "name": "David Soto",
+    "age": 70,
+    "address": {
+        "street": "Michael Mall",
+        "city": "Riveramouth",
+        "state": "Florida",
+        "zip": "07377"
+    },
+    "contact": {
+        "phone": "(699)489-2595x1740",
+        "servicePhone": "800771428"
+    },
+    "birthday": "1955-18-10",
+    "ip": "206.163.34.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Into serious main father party possible as. Us enough defense paper leave fall care short. Evidence least community bag.",
+        "bio": "Window most could. Mind appear nation allow. Against boy leader break probably. Century sister entire art science drive practice.\nPainting hotel baby. Visit your two."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
