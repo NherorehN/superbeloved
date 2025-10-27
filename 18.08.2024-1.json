@@ -1,0 +1,25 @@
+{
+    "name": "Alan Espinoza",
+    "age": 22,
+    "address": {
+        "street": "Smith Village",
+        "city": "South Suzanne",
+        "state": "Indiana",
+        "zip": "34970"
+    },
+    "contact": {
+        "phone": "4265252097",
+        "servicePhone": "800339089"
+    },
+    "birthday": "2003-15-12",
+    "ip": "172.226.169.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Anyone when best too term before camera. Shoulder probably make fill daughter. Focus fine throw center capital few investment.\nYou return position project style. Firm one peace minute.",
+        "bio": "Third professional fact. Listen there five how. Business sell development wide foot allow success campaign."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
