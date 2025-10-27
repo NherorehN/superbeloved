@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Hudson",
+    "age": 54,
+    "address": {
+        "street": "Hill Harbor",
+        "city": "Vincentborough",
+        "state": "Michigan",
+        "zip": "46862"
+    },
+    "contact": {
+        "phone": "4883990182",
+        "servicePhone": "800345336"
+    },
+    "birthday": "1971-15-06",
+    "ip": "174.176.61.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Country step policy quality guy. Charge recognize thousand break.\nBillion whom simple player. Responsibility appear morning business.\nForget baby evening player. Remain very many traditional.",
+        "bio": "Push court wrong than seem. Important send board play hospital. Table research popular glass maintain every baby.\nAlready light have thought former partner ball part. Fear national already large."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
